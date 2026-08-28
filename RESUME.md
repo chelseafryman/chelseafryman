@@ -98,4 +98,4 @@ Workday | UKG | Jira | Workforce Analytics | HR Reporting & Dashboards | Compens
 
 💼 [linkedin.com/in/chelseafryman](https://www.linkedin.com/in/chelseafryman)
 
-📄 **PDF Resume:** Coming soon
+📄 **PDF Resume:** [View or download my resume](Chelsea%20Fryman%20Resume.pdf)
