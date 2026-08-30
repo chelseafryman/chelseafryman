@@ -26,6 +26,8 @@ I'm known for asking thoughtful questions before offering recommendations. The b
 
 I'm the founder and organizer of **DisruptHR Colorado Springs**, where I bring together HR and business leaders to challenge conventional thinking and explore the future of work in practical ways. I also enjoy mentoring HR professionals and developing future leaders.
 
+Beyond HR, I'm Colorado-based, usually hiking or playing pickleball, always planning the next trip, and firmly committed to keeping the AC cold enough for a blanket year-round. 😊
+
 I believe the organizations that thrive won't necessarily be the ones with the best technology. They'll be the ones that build adaptable leaders, design organizations that can evolve, and create workplaces where people grow alongside the business.
 
 ## Learn More
