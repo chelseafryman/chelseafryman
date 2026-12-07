@@ -34,7 +34,7 @@ More recently, that work has increasingly included the future of work and AI: he
 
 ### CACI International / ARKA Group
 
-**Manager, Human Resources Consultant, Organizational Design & Effectiveness | 2026–Present**
+**Principal, Human Resources Consultant | 2026–Present**
 **Senior Human Resources Manager | 2025–2026**
 **Human Resources Manager | 2024–2025**
 
